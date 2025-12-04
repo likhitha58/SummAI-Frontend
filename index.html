@@ -1,0 +1,73 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>SmartSummarize — Home</title>
+  <link href="styles.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- NAVBAR -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a class="brand" href="index.html">
+        <div class="logo">AI</div>
+        <div class="brand-text">SmartSummarize</div>
+      </a>
+
+      <nav class="nav-links">
+        <a class="nav-link" href="summarizer.html">Model</a>
+        <div class="profile">
+          <button id="profileBtn" class="profile-btn">
+            <!-- <img src="https://via.placeholder.com/40" alt="profile" class="profile-pic"> -->
+            <span class="profile-name">Profile</span>
+            <span class="caret">▾</span>
+          </button>
+          <div id="profileDropdown" class="dropdown hidden">
+            <button id="loginBtn" class="dropdown-item">Login</button>
+            <button id="logoutBtn" class="dropdown-item">Logout</button>
+          </div>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO / ABOUT -->
+  <main class="page">
+    <section class="hero glass">
+      <h1>Summarize Business Content — Fast & Clear</h1>
+      <p class="lead">
+        SmartSummarize shortens business articles, reports, or emails into meaningful one-paragraph summaries.
+        Choose an extraction or abstractive model from Model Options.This demo page shows a clean interface and sample behaviors.
+      </p>
+
+      <div class="howto">
+        <h3>How to use</h3>
+        <ol>
+          <li>Click <strong>Model Options</strong> to open the summarizer UI.</li>
+          <li>Paste an article, report, or long email into the left panel.</li>
+          <li>Choose summarization style & hit <strong>Summarize</strong>. Results appear on the right.</li>
+        </ol>
+      </div>
+
+      <div class="features-grid">
+        <div class="feature glass-mini">
+          <h4>Extractive</h4>
+          <p>Selects important sentences from the source. Faster, preserves phrasing.</p>
+        </div>
+        <div class="feature glass-mini">
+          <h4>Abstractive</h4>
+          <p>Generates concise, human-like summaries — may paraphrase and condense content.</p>
+        </div>
+        <div class="feature glass-mini">
+          <h4>Business Focus</h4>
+          <p>Optimized for BI reports, executive summaries and email digests.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+  <script src="dummyApi.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
